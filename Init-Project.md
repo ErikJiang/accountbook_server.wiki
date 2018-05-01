@@ -14,7 +14,26 @@ pipenv shell # 运行并进入虚拟环境
 echo "source /home/ink/.local/share/virtualenvs/accountbook_server/bin/activate" > accountbook_server/.env
 ```
 
-4. 安装`Django`并启动服务
+4. 启用`mysql`数据库
+``` bash
+pipenv install mysqlclient # 安装mysql依赖包
+```
+修改`accountbook/settings.py`的`DATABASES.default`设置项：
+``` py
+{
+  'ENGINE': 'django.db.backends.mysql',
+  'NAME': 'accountbook',
+  'USER': 'test',
+  'PASSWORD': 'jiangink',
+  'HOST': '127.0.0.1'
+}
+```
+进入mysql命令行，创建`accountbook`数据库:
+``` sql
+create database accountbook;
+```
+
+5. 安装`Django`并启动服务
 ``` bash
 pipenv install django # 安装django包
 python manage.py runserver # 启动项目服务

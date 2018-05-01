@@ -2,8 +2,8 @@
 ``` bash
 pipenv install djangorestframework
 ```
-### 2. 创建 `users` 应用
+### 2. 创建 `bills` 应用
 ``` bash
-mkdir -p apps/users
-python manage.py startapp users apps/users
+mkdir -p apps/bills
+python manage.py startapp bills apps/bills
 ```

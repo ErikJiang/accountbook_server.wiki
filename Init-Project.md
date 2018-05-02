@@ -35,6 +35,6 @@ create database accountbook;
 
 ### 5. 安装`Django`并启动服务
 ``` bash
-pipenv install django # 安装django包
+pipenv install Django==2.0.5 # 安装django包
 python manage.py runserver # 启动项目服务
 ```

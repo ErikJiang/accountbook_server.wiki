@@ -1,4 +1,5 @@
 ### 1. 创建工程
+`django-admin`tool version>=2.0; 
 ``` bash
 django-admin startproject accountbook accountbook_server/
 ```

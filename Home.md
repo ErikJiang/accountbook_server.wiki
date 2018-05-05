@@ -1,5 +1,10 @@
 Welcome to the accountbook_server wiki!
 
+## 目录
+1. (初始化项目)[https://github.com/JiangInk/accountbook_server/wiki/Init-Project]
+2. (DRF项目结构搭建)[https://github.com/JiangInk/accountbook_server/wiki/DRF-sample-step]
+
+---
 
 ### 用户资源（Users）
 * 登录：/users/signin

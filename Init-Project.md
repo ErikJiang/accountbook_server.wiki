@@ -31,7 +31,7 @@ pipenv install mysqlclient # 安装mysql依赖包
 ```
 进入mysql命令行，创建`accountbook`数据库:
 ``` sql
--- 必须制定字符集，否则之后执行migrate会存在中文字符编码问题
+-- 必须指定字符集，否则之后执行migrate生成的表会存在中文字符编码问题
 CREATE DATABASE accountbook DEFAULT CHARACTER SET utf8 DEFAULT COLLATE utf8_general_ci;
 ```
 

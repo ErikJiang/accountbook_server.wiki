@@ -32,8 +32,8 @@ INSTALLED_APPS = [
 ```
 
 ### 4. 创建账目`bills`及分类`categorys`数据模型
+* `apps/categorys/models.py`:
 ``` py
-# 1. apps/categorys/models.py
 from django.db import models
 from django.contrib.auth.models import User
 
@@ -59,7 +59,10 @@ class Categorys(models.Model):
     class Meta:
         db_table = "categorys"
 
-# 2. apps/bills/models.py
+```
+
+* `apps/bills/models.py`:
+``` py
 from django.db import models
 from django.contrib.auth.models import User
 from apps.categorys.models import Categorys
@@ -102,3 +105,75 @@ $ python manage.py sqlmigrate categorys 0001
 $ python manage.py migrate
 
 ```
+
+### 6. 序列化 Serializers
+* `apps/categorys/serializers.py`:
+``` py
+from rest_framework import serializers
+from apps.categorys.models import Categorys
+
+class CategorySerializer(serializers.ModelSerializer):
+    class Meta:
+        model = Categorys
+        fields = ('id', 'user_id', 'parent_id', 'is_default', 'bill_type', 'name')
+```
+
+* `apps/categorys/serializers.py`:
+``` py
+from rest_framework import serializers
+from apps.bills.models import Bills
+
+class BillSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = Bills
+        fields = ('user_id', 'category_id', 'bill_type', 'amount', 'remarks', 'record_date')
+```
+
+### 7. DRF视图集(ViewSet)实现 Views
+* `apps/bills/views.py`:
+``` py
+from apps.bills.models import Bills
+from apps.bills.serializers import BillSerializer
+from rest_framework import viewsets
+
+class BillsViewSet(viewsets.ModelViewSet):
+    queryset = Bills.objects.all()
+    serializer_class = BillSerializer
+```
+
+* `apps/categorys/views.py`:
+``` py
+from apps.categorys.models import Categorys
+from apps.categorys.serializers import CategorySerializer
+from rest_framework import viewsets
+
+class CategorysViewSet(viewsets.ModelViewSet):
+    queryset = Categorys.objects.all()
+    serializer_class = CategorySerializer
+```
+
+### 8. 建立DRF路由 Routers
+`accountbook/urls.py`:
+``` py
+from django.contrib import admin
+from django.urls import path, include
+from rest_framework import routers
+from apps.bills.views import BillsViewSet
+from apps.categorys.views import CategorysViewSet
+
+router = routers.DefaultRouter()
+router.register(r'bills', BillsViewSet)
+router.register(r'categorys', CategorysViewSet)
+
+urlpatterns = [
+    path('admin/', admin.site.urls),
+    path('api/', include(router.urls))
+]
+
+```
+
+最后默认访问：http://127.0.0.1:8000/api/ 查看API页面
+
+
+
+

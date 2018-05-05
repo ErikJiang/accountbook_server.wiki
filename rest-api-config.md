@@ -1,6 +1,6 @@
 ### 1. 安装 REST 框架包
 ``` bash
-$ pipenv install djangorestframework==3.7
+$ pipenv install djangorestframework==3.8.2
 ```
 
 ### 2. 创建应用

@@ -1,3 +1,10 @@
+> `DRF`即：Django REST framework
+
+> DRF开发主要步骤大体如下：
+`创建模型Model` -> `创建序列化器Serializer` -> `创建视图View` -> `组建路由Router`
+
+---
+
 ### 1. 安装 REST 框架包
 ``` bash
 $ pipenv install djangorestframework==3.8.2

@@ -31,7 +31,8 @@ pipenv install mysqlclient # 安装mysql依赖包
 ```
 进入mysql命令行，创建`accountbook`数据库:
 ``` sql
-create database accountbook;
+-- 必须制定字符集，否则之后执行migrate会存在中文字符编码问题
+CREATE DATABASE accountbook DEFAULT CHARACTER SET utf8 DEFAULT COLLATE utf8_general_ci;
 ```
 
 ### 5. 安装`Django`并启动服务

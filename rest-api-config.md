@@ -17,11 +17,12 @@ $ python manage.py startapp categorys apps/categorys # 分类相关
 $ python manage.py startapp summaries apps/summaries # 统计相关
 ```
 
-### 4. 在配置中添加新增的应用
+### 3. 在配置中添加新增的应用
 在`accountbook/settings.py`文件中添加新增的应用
 ```
 INSTALLED_APPS = [
     ...
+    'rest_framework',
     'apps.utils',
     'apps.users',
     'apps.bills',
@@ -30,8 +31,7 @@ INSTALLED_APPS = [
 ]
 ```
 
-
-### 5. 创建账目`bills`及分类`categorys`数据模型
+### 4. 创建账目`bills`及分类`categorys`数据模型
 ``` py
 # 1. apps/categorys/models.py
 from django.db import models
@@ -89,9 +89,16 @@ class Bills(models.Model):
 
 ```
 
-### 6. 迁移 Magrate
+### 5. 迁移 Magrate
 ``` bash
 # 生成迁移文件
+$ python manage.py makemigrations
 
+# 查看应用中的迁移SQL
+$ python manage.py sqlmigrate bills 0001
+$ python manage.py sqlmigrate categorys 0001
+
+# 执行迁移
+$ python manage.py migrate
 
 ```

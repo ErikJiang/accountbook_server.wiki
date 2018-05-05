@@ -40,3 +40,6 @@ CREATE DATABASE accountbook DEFAULT CHARACTER SET utf8 DEFAULT COLLATE utf8_gene
 pipenv install Django==2.0.5 # 安装django包
 python manage.py runserver # 启动项目服务
 ```
+
+---
+> 注： 需要注意实际项目中，应该事先搭建好`pipenv shell`的Django2.0版本环境后，再使用`django-admin`脚手架工具生成初始代码，否则若本地环境`django-admin`的版本与虚拟环境中的版本不一致，会造成一定的冲突问题，这里没时间调整，备注下望知晓；

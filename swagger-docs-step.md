@@ -24,3 +24,12 @@ urlpatterns = [
 ]
 ``` 
 访问`http://127.0.0.1:8000/docs/`查看`swagger`文档;
+
+### 4. 登录登出
+默认不设置，点击登录会调转到错误的登录URL上，故这里复用RDF中的登录登出，
+设置`accountbook/settings.py`文件，添加如下：
+``` py
+LOGIN_URL = 'rest_framework:login'
+LOGOUT_URL = 'rest_framework:logout'
+```
+即可正常登录登出，并获得发送请求的权限；

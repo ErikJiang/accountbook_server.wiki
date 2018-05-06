@@ -3,6 +3,50 @@
 > DRF开发主要步骤大体如下：
 `创建模型Model` -> `创建序列化器Serializer` -> `创建视图View` -> `组建路由Router`
 
+> 项目目录结构如下：
+```
+.
+├── LICENSE
+├── Pipfile
+├── Pipfile.lock
+├── README.md
+├── accountbook
+│   ├── __init__.py
+│   ├── settings.py
+│   ├── urls.py
+│   └── wsgi.py
+├── apps
+│   ├── bills
+│   │   ├── __init__.py
+│   │   ├── admin.py
+│   │   ├── apps.py
+│   │   ├── migrations
+│   │   │   ├── 0001_initial.py
+│   │   │   └── __init__.py
+│   │   ├── models.py
+│   │   ├── serializers.py
+│   │   ├── tests.py
+│   │   └── views.py
+│   ├── categorys
+│   │   ├── __init__.py
+│   │   ├── admin.py
+│   │   ├── apps.py
+│   │   ├── migrations
+│   │   │   ├── 0001_initial.py
+│   │   │   └── __init__.py
+│   │   ├── models.py
+│   │   ├── serializers.py
+│   │   ├── tests.py
+│   │   └── views.py
+│   ├── summaries
+|   |   └── ...
+│   ├── users
+|   |   └── ...
+│   └── utils
+|       └── ...
+└── manage.py
+```
+
 ---
 
 ### 1. 安装 REST 框架包

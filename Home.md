@@ -5,12 +5,13 @@ Welcome to the accountbook_server wiki!
 * 方便广大`Django`初学者学习（当然如果有人看的话...^▽^）
 
 本项目及相关依赖版本信息请查阅[`Pipfile`](https://github.com/JiangInk/accountbook_server/blob/master/Pipfile)
+---
 
-## 目录
+## 一、目录
 1. [初始化项目](https://github.com/JiangInk/accountbook_server/wiki/Init-Project)
 2. [DRF项目结构搭建](https://github.com/JiangInk/accountbook_server/wiki/DRF-sample-step)
 
----
+## 二、接口
 
 ### 用户资源（Users）
 * 登录：/users/signin

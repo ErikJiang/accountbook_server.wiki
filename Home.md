@@ -11,7 +11,7 @@ Welcome to the accountbook_server wiki!
 ## 一、目录
 1. [初始化项目](https://github.com/JiangInk/accountbook_server/wiki/Init-Project)
 2. [DRF项目结构搭建](https://github.com/JiangInk/accountbook_server/wiki/DRF-sample-step)
-3. [关于DRF的其他](https://github.com/JiangInk/accountbook_server/wiki/DRF-sample-step)
+3. [关于DRF的其他](https://github.com/JiangInk/accountbook_server/wiki/DRF-other-info)
 
 ## 二、接口
 

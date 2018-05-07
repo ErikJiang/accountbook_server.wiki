@@ -4,7 +4,14 @@
 * 方便自己查阅总结理解
 * 方便广大`Django`初学者学习（当然如果有人看的话...^▽^）
 
-本项目及相关依赖版本信息请查阅[`Pipfile`](https://github.com/JiangInk/accountbook_server/blob/master/Pipfile)
+本项目及相关依赖版本信息如下，详情请查阅[`Pipfile`](https://github.com/JiangInk/accountbook_server/blob/master/Pipfile):
+* `django v2.0.5`
+* `mysqlclient v1.3.12`
+* `djangorestframework v3.8.2`
+* `django-rest-swagger v2.2.0`
+* `django-rest-auth v0.9.3`
+* `django-allauth v0.35.0`
+
 
 ## 目录
 1. [接口文档草稿](https://github.com/JiangInk/accountbook_server/wiki/API-Docs)

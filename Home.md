@@ -12,4 +12,4 @@
 3. [DRF项目结构搭建](https://github.com/JiangInk/accountbook_server/wiki/DRF-Sample-Step)
 4. [DRF权限设置](https://github.com/JiangInk/accountbook_server/wiki/DRF-Permission)
 5. [Swagger文档化](https://github.com/JiangInk/accountbook_server/wiki/Swagger-Docs-Step)
-6. [DRF用户认证](https://github.com/JiangInk/accountbook_server/wiki/DRF-User-Auth)
+6. [DRF用户自定义及认证](https://github.com/JiangInk/accountbook_server/wiki/DRF-User-Auth)

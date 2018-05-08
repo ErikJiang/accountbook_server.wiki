@@ -1,6 +1,6 @@
 ## 接口说明
 
-### 用户资源（Users）
+### 用户资源（Users | Rest-Auth）
 * 登录：`POST`: /rest-auth/login/
 * 注销：`POST`: /rest-auth/logout/
 * 注册：`POST`: /rest-auth/registration/

@@ -1,10 +1,12 @@
 ## 接口说明
 
 ### 用户资源（Users）
-* 登录：/users/signin
-* 注销：/users/signout
-* 编辑：/users/edit
-* 明细：/users/detail
+* 登录：`POST`: /rest-auth/login/
+* 注销：`POST`: /rest-auth/logout/
+* 注册：`POST`: /rest-auth/registration/
+* 修改密码：`POST`: /rest-auth/password/change/
+* 修改信息：`PUT`: /rest-auth/user/
+* 详情信息：`GET`: /rest-auth/user/
 
 ### 账单资源（Summaries）
 
@@ -18,16 +20,19 @@
 
 
 ### 账单资源（Bills）
-* 列表：/bills/list[注：支持类别、日期范围搜索，按时间、金额排序以及分页等]
-* 明细：/bills/detail
-* 编辑：/bills/edit
-* 删除：/bills/remove[注：支持批量删除]
+* 账单列表：`GET`: /bills/ [注：支持类别、日期范围搜索，按时间、金额排序以及分页等]
+* 新增账目：`POST`: /bills/
+* 账目明细：`GET`: /bills/{id}
+* 编辑账目：`PUT`: /bills/{id}
+* 删除账目：`DELETE`: /bills/{id}
+* 批量删除: `DELETE`: /bills/batch
 
 ### 类别资源（Categorys）
-* 列表：/categorys/list
-* 明细：/categorys/detail
-* 编辑：/categorys/edit
-* 删除：/categorys/remove
+* 类别列表：`GET`: /categorys/ 
+* 新增类别：`POST`: /categorys/
+* 类别明细：`GET`: /categorys/{id}
+* 编辑类别：`PUT`: /categorys/{id}
+* 删除类别：`DELETE`: /categorys/{id}
 
 ### 数据资源（Utils）
 * 导入：/utils/import

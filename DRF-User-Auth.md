@@ -12,7 +12,7 @@
 ---
 ### 文中涉及到的点：
 
-#### 比较重要的两个依赖： `django-rest-auth` & `django-allauth`
+#### 比较重要的两个依赖： [`django-rest-auth`](http://django-rest-auth.readthedocs.io/en/latest/) & [`django-allauth`](https://django-allauth.readthedocs.io/en/latest/index.html)
 提供用户注册、登录、注销、密码更改、密码重置、账户管理、社交认证等接口功能
 
 #### 代码改动

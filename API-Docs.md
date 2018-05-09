@@ -1,4 +1,4 @@
-## 接口说明
+## 接口清单
 
 ### 用户及认证资源（Users | Rest-Auth）
 * 登录：`POST`: /rest-auth/login/

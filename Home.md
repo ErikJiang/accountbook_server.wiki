@@ -14,7 +14,7 @@
 
 
 ## 目录
-1. [接口文档草稿](https://github.com/JiangInk/accountbook_server/wiki/API-Docs)
+1. [接口清单概要](https://github.com/JiangInk/accountbook_server/wiki/API-Docs)
 2. [项目环境初始化](https://github.com/JiangInk/accountbook_server/wiki/Init-Project)
 3. [DRF项目结构搭建](https://github.com/JiangInk/accountbook_server/wiki/DRF-Sample-Step)
 4. [DRF权限设置](https://github.com/JiangInk/accountbook_server/wiki/DRF-Permission)

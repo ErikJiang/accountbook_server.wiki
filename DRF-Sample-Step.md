@@ -3,7 +3,7 @@
 > `DRF`即：Django REST framework
 
 > DRF开发主要步骤大体如下：
-`创建模型Model` -> `创建序列化器Serializer` -> `创建视图View` -> `组建路由Router`
+> `创建模型Model` -> `创建序列化器Serializer` -> `创建视图View` -> `组建路由Router`
 
 > 项目目录结构如下：
 ``` bash

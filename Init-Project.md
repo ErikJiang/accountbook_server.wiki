@@ -1,3 +1,5 @@
+## 项目环境初始化
+
 ### 1. 创建工程
 `django-admin`tool version>=2.0; 
 ``` bash

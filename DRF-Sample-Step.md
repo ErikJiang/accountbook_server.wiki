@@ -6,19 +6,20 @@
 `创建模型Model` -> `创建序列化器Serializer` -> `创建视图View` -> `组建路由Router`
 
 > 项目目录结构如下：
-```
+``` bash
 .
 ├── LICENSE
-├── Pipfile
+├── Pipfile # 相关依赖管理文件
 ├── Pipfile.lock
 ├── README.md
-├── accountbook
+├── accountbook # 项目相关
 │   ├── __init__.py
 │   ├── settings.py
 │   ├── urls.py
 │   └── wsgi.py
-├── apps
-│   ├── bills
+├── api  # API 入口
+├── apps # 应用 入口
+│   ├── bills # 账目相关
 │   │   ├── __init__.py
 │   │   ├── admin.py
 │   │   ├── apps.py
@@ -29,7 +30,7 @@
 │   │   ├── serializers.py
 │   │   ├── tests.py
 │   │   └── views.py
-│   ├── categorys
+│   ├── categorys # 类别相关
 │   │   ├── __init__.py
 │   │   ├── admin.py
 │   │   ├── apps.py
@@ -40,11 +41,11 @@
 │   │   ├── serializers.py
 │   │   ├── tests.py
 │   │   └── views.py
-│   ├── summaries
+│   ├── summaries # 概要统计相关
 |   |   └── ...
-│   ├── users
+│   ├── users # 用户相关
 |   |   └── ...
-│   └── utils
+│   └── utils # 工具相关
 |       └── ...
 └── manage.py
 ```

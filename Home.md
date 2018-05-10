@@ -20,4 +20,4 @@
 4. [DRF权限设置](https://github.com/JiangInk/accountbook_server/wiki/DRF-Permission)
 5. [Swagger文档化](https://github.com/JiangInk/accountbook_server/wiki/Swagger-Docs-Step)
 6. [DRF用户自定义及认证](https://github.com/JiangInk/accountbook_server/wiki/DRF-User-Auth)
-7. [关于Django中的Enum类型]()
+7. [关于Django中的Enum类型](https://github.com/JiangInk/accountbook_server/wiki/Django-Enum-Type)

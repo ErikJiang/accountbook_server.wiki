@@ -32,8 +32,8 @@ class Student(models.Model):
 ### 2. 第三方的实现方式
 
 其实可供选择且靠谱的第三方实现并不多，最终仅锁定了两个：
-* [5monkeys/django-enumfield](https://github.com/5monkeys/django-enumfield):latest commit 2015.11.18
-* [hzdg/django-enumfields](https://github.com/hzdg/django-enumfields):latest commit 2018.03.09
+* [5monkeys/django-enumfield](https://github.com/5monkeys/django-enumfield):  latest commit 2015.11.18
+* [hzdg/django-enumfields](https://github.com/hzdg/django-enumfields):  latest commit 2018.03.09
 
 对比了一下，最终采用了第二个，第一个感觉没人维护了，呃...
 

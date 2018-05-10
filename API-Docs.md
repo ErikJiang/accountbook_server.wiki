@@ -25,7 +25,7 @@
 * 账目明细：`GET`: /bills/{id}
 * 编辑账目：`PUT`: /bills/{id}
 * 删除账目：`DELETE`: /bills/{id}
-* 批量删除: `DELETE`: /bills/batch
+* 批量删除：`DELETE`: /bills/batch
 
 ### 类别资源（Categorys）
 * 类别列表：`GET`: /categorys/ 

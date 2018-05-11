@@ -29,6 +29,7 @@ class BillsFilter(filters.FilterSet):
     """
     账目过滤器
     """
+    bill_type = filters.NumberFilter(name='bill_type')
     min_amount = filters.NumberFilter(name='amount', lookup_expr='gte')
     max_amount = filters.NumberFilter(name='amount', lookup_expr='lte')
     start_date = filters.DateFilter(name='record_date', lookup_expr='gte')
@@ -66,4 +67,3 @@ class BillsViewSet(viewsets.ModelViewSet):
         return Bills.objects.filter(user=self.request.user)
 
 ```
-https://chown-jane-y.github.io/2017/09/13/Django-REST-framework%E9%81%87%E5%88%B0%E7%9A%84%E9%97%AE%E9%A2%98-%E4%BA%8C/

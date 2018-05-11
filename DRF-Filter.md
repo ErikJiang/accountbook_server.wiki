@@ -13,16 +13,43 @@ $ pipenv install django-filter
 ```
 ### 2. 项目配置中添加该库应用：
 ``` py
-# settings.py
+# accountbook/settings.py
 INSTALLED_APPS = [
     ...
     'django-filters',
     ...
 ]
 ```
-### 3. 视图中的设置：
+### 3. 创建过滤器：
 ``` py
+from django_filters import rest_framework as filters
+from apps.bills.models import Bills
 
+class BillsFilter(filters.FilterSet):
+    """
+    账目过滤器
+    """
+    min_amount = filters.NumberFilter(name='amount', lookup_expr='gte')
+    max_amount = filters.NumberFilter(name='amount', lookup_expr='lte')
+    start_date = filters.DateFilter(name='record_date', lookup_expr='gte')
+    end_date = filters.DateFilter(name='record_date', lookup_expr='lte')
+    remarks = filters.CharFilter(name='remarks', lookup_expr='icontains')
+
+    class Meta:
+        model = Bills
+        fields = (
+            'category',
+            'bill_type',
+            'min_amount',
+            'max_amount',
+            'start_date',
+            'end_date',
+        )
+```
+
+### 4. 视图中的设置：
+``` py
+# apps/bills/views.py
 from django_filters.rest_framework import DjangoFilterBackend
 from rest_framework.filters import OrderingFilter
 from apps.bills.filters import BillsFilter
@@ -33,6 +60,10 @@ class BillsViewSet(viewsets.ModelViewSet):
     filter_backends = (DjangoFilterBackend, OrderingFilter)
     filter_class = BillsFilter
     ordering_fields = ('amount', 'record_date')
+    
+    # 覆写查询集，仅查询当前用户下的账目数据
+    def get_queryset(self):
+        return Bills.objects.filter(user=self.request.user)
 
 ```
 https://chown-jane-y.github.io/2017/09/13/Django-REST-framework%E9%81%87%E5%88%B0%E7%9A%84%E9%97%AE%E9%A2%98-%E4%BA%8C/

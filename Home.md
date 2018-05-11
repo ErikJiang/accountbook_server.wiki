@@ -21,7 +21,7 @@
 5. [Swagger文档化](https://github.com/JiangInk/accountbook_server/wiki/Swagger-Docs-Step)
 6. [DRF用户自定义及认证](https://github.com/JiangInk/accountbook_server/wiki/DRF-User-Auth)
 7. [Django中的Enum类型](https://github.com/JiangInk/accountbook_server/wiki/Django-Enum-Type)
-8. [DRF查询过滤](https://github.com/JiangInk/accountbook_server/wiki/DRF-Filter)
+8. [DRF 过滤与分页](https://github.com/JiangInk/accountbook_server/wiki/DRF-Filter)
 
 ## 待处理清单
 1. 列表的多条件筛选

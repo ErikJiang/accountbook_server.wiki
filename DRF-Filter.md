@@ -67,4 +67,4 @@ class BillsViewSet(viewsets.ModelViewSet):
         return Bills.objects.filter(user=self.request.user)
 
 ```
-https://github.com/JiangInk/accountbook_server/commit/61b0f8f95db64784c5c5710790059d31b175bcbd
+commit: [61b0f8f95db64784c5c5710790059d31b175bcbd](https://github.com/JiangInk/accountbook_server/commit/61b0f8f95db64784c5c5710790059d31b175bcbd)

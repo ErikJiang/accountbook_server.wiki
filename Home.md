@@ -14,15 +14,16 @@
 
 
 ## 目录
-1. [接口清单概要](https://github.com/JiangInk/accountbook_server/wiki/API-Docs)
-2. [项目环境初始化](https://github.com/JiangInk/accountbook_server/wiki/Init-Project)
-3. [DRF项目结构搭建](https://github.com/JiangInk/accountbook_server/wiki/DRF-Sample-Step)
-4. [DRF权限设置](https://github.com/JiangInk/accountbook_server/wiki/DRF-Permission)
-5. [Swagger文档化](https://github.com/JiangInk/accountbook_server/wiki/Swagger-Docs-Step)
-6. [DRF用户自定义及认证](https://github.com/JiangInk/accountbook_server/wiki/DRF-User-Auth)
-7. [Django中的Enum类型](https://github.com/JiangInk/accountbook_server/wiki/Django-Enum-Type)
-8. [DRF过滤与分页](https://github.com/JiangInk/accountbook_server/wiki/DRF-Filter)
-9. [有关程序调试]() # todo
+01. [接口清单概要](https://github.com/JiangInk/accountbook_server/wiki/API-Docs)
+02. [项目环境初始化](https://github.com/JiangInk/accountbook_server/wiki/Init-Project)
+03. [DRF项目结构搭建](https://github.com/JiangInk/accountbook_server/wiki/DRF-Sample-Step)
+04. [DRF权限设置](https://github.com/JiangInk/accountbook_server/wiki/DRF-Permission)
+05. [Swagger文档化](https://github.com/JiangInk/accountbook_server/wiki/Swagger-Docs-Step)
+06. [DRF用户自定义及认证](https://github.com/JiangInk/accountbook_server/wiki/DRF-User-Auth)
+07. [Django中的Enum类型](https://github.com/JiangInk/accountbook_server/wiki/Django-Enum-Type)
+08. [DRF过滤与分页](https://github.com/JiangInk/accountbook_server/wiki/DRF-Filter)
+09. [DRF自定义路由行为](https://github.com/JiangInk/accountbook_server/wiki/DRF-Extra-Actions)
+10. [有关程序调试]() # todo
 
 ## 待处理清单
 1. 添加账目批量删除接口

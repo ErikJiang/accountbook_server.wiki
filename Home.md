@@ -22,6 +22,7 @@
 6. [DRF用户自定义及认证](https://github.com/JiangInk/accountbook_server/wiki/DRF-User-Auth)
 7. [Django中的Enum类型](https://github.com/JiangInk/accountbook_server/wiki/Django-Enum-Type)
 8. [DRF过滤与分页](https://github.com/JiangInk/accountbook_server/wiki/DRF-Filter)
+9. [有关程序调试]()
 
 ## 待处理清单
 1. 列表的多条件筛选

@@ -22,11 +22,10 @@
 06. [DRF用户自定义及认证](https://github.com/JiangInk/accountbook_server/wiki/DRF-User-Auth)
 07. [Django中的Enum类型](https://github.com/JiangInk/accountbook_server/wiki/Django-Enum-Type)
 08. [DRF过滤与分页](https://github.com/JiangInk/accountbook_server/wiki/DRF-Filter)
-09. [DRF自定义路由行为](https://github.com/JiangInk/accountbook_server/wiki/DRF-Extra-Actions) # todo
-10. [有关程序调试](https://github.com/JiangInk/accountbook_server/wiki/Program-Debug) # todo
+09. [DRF自定义路由行为](https://github.com/JiangInk/accountbook_server/wiki/DRF-Extra-Actions)
+10. [有关程序调试](https://github.com/JiangInk/accountbook_server/wiki/Program-Debug)
 
 ## 待处理清单
-1. 添加账目批量删除接口
-2. 认证机制及对应接口调用方式（注销、注册、注册验证...）
-3. 统计概要相关接口实现
-4. 导入导出接口实现
+1. 认证机制及对应接口调用方式（注销、注册、注册验证...）
+2. 统计概要相关接口实现
+3. 导入导出接口实现

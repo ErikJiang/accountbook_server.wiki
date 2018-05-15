@@ -23,7 +23,7 @@
 07. [Django中的Enum类型](https://github.com/JiangInk/accountbook_server/wiki/Django-Enum-Type)
 08. [DRF过滤与分页](https://github.com/JiangInk/accountbook_server/wiki/DRF-Filter)
 09. [DRF自定义路由行为](https://github.com/JiangInk/accountbook_server/wiki/DRF-Extra-Actions)
-10. [有关程序调试](https://github.com/JiangInk/accountbook_server/wiki/Program-Debug)
+
 
 ## 待处理清单
 1. 认证机制及对应接口调用方式（注销、注册、注册验证...）

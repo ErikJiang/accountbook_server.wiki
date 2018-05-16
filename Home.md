@@ -23,6 +23,7 @@
 07. [Django中的Enum类型](https://github.com/JiangInk/accountbook_server/wiki/Django-Enum-Type)
 08. [DRF过滤与分页](https://github.com/JiangInk/accountbook_server/wiki/DRF-Filter)
 09. [DRF自定义路由行为](https://github.com/JiangInk/accountbook_server/wiki/DRF-Extra-Actions)
+10. [DRF接口文档内容扩展](https://github.com/JiangInk/accountbook_server/wiki/Markdown-API-Docs)
 
 
 ## 待处理清单

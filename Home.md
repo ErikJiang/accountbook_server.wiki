@@ -1,10 +1,10 @@
 
 ## 介绍
-此`WIKI`主要记录开发该项目的大体流程步骤，记录的目的：
-* 方便自己查阅总结理解
-* 方便广大`Django`初学者学习（当然如果有人看的话...^▽^）
+此`WiKi`主要记录了开发这个项目的大体流程步骤以及遇到一些问题的总结，记录的目的：
+* 方便自己查阅备忘
+* 方便`Django`初学者学习（当然如果有人看的话...^▽^）
 
-本项目及相关依赖版本信息如下，详情请查阅[`Pipfile`](https://github.com/JiangInk/accountbook_server/blob/master/Pipfile):
+本项目基于`Python3.6`和`Django2.0`, 相关依赖版本信息如下, 详情请查阅[`Pipfile`](https://github.com/JiangInk/accountbook_server/blob/master/Pipfile):
 * `django v2.0.5`
 * `mysqlclient v1.3.12`
 * `djangorestframework v3.8.2`

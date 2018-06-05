@@ -24,7 +24,7 @@
 08. [DRF过滤与分页](https://github.com/JiangInk/accountbook_server/wiki/DRF-Filter)
 09. [DRF自定义路由行为](https://github.com/JiangInk/accountbook_server/wiki/DRF-Extra-Actions)
 10. [DRF接口文档内容扩展](https://github.com/JiangInk/accountbook_server/wiki/Markdown-API-Docs)
-
+11. [DRF处理跨域问题](https://github.com/JiangInk/accountbook_server/wiki/DRF-CORS)
 
 ## 待处理清单
 1. 导入导出接口实现
